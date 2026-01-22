@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "react",
+    "dueDate": "2026-01-22",
+    "completed": true
+  },
+  {
+    "id": "2",
+    "title": "node",
+    "dueDate": "2026-01-23",
+    "completed": true
+  },
+  {
+    "id": "5daba609-cea8-402d-b6f3-137e1b561b5d",
+    "title": "fazil",
+    "dueDate": "2026-01-15",
+    "completed": false
+  },
+  {
+    "id": "9bd2c362-b9bb-4e6a-8c2b-b99f3f117285",
+    "title": "fazil",
+    "dueDate": "2026-01-22",
+    "completed": false
+  },
+  {
+    "id": "5160a32c-687f-4df9-9162-2b595b588801",
+    "title": "ssw",
+    "dueDate": "2026-01-29",
+    "completed": false
+  }
+]
